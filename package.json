@@ -1,0 +1,73 @@
+{
+  "name": "eaa-wcag-source-linter",
+  "displayName": "EAA WCAG 2.2 Anti-Overlay Source Linter (Offline Ed25519)",
+  "description": "Real-time IDE accessibility linter for HTML, JSX, TSX, Vue, Svelte & CSS: catches WCAG 2.2 / EU EAA violations (missing alt, non-semantic click handlers, contrast < 4.5:1, outline:none, overlay scripts) without cloud overlays.",
+  "version": "1.0.0",
+  "publisher": "flyinghippo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaomo945/eaa-wcag-source-linter.git"
+  },
+  "homepage": "https://tryouraitools.com/tools/shopify-eaa-wcag-self-check/",
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Linters",
+    "Testing",
+    "Other"
+  ],
+  "keywords": [
+    "wcag linter",
+    "accessibility audit",
+    "eaa compliance",
+    "a11y jsx",
+    "color contrast checker"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./src/extension.js",
+  "scripts": {
+    "test": "node --test tests/test_extension.mjs"
+  },
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "eaa-wcag-source-linter",
+          "title": "EAA WCAG 2.2 Linter",
+          "icon": "media/sidebar-icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "eaa-wcag-source-linter": [
+        {
+          "id": "eaaWcagLinterView",
+          "name": "WCAG 2.2 Source Audit"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "eaaWcag.scanWorkspace",
+        "title": "EAA WCAG Linter: Scan Workspace Source Files (Free)"
+      },
+      {
+        "command": "eaaWcag.exportProReport",
+        "title": "EAA WCAG Pro: Export Remediation Report & SARIF (EA1 / BP1)"
+      },
+      {
+        "command": "eaaWcag.activateLicense",
+        "title": "EAA WCAG Linter: Activate Offline License Key (EA1 / BP1)"
+      },
+      {
+        "command": "eaaWcag.clearLicense",
+        "title": "EAA WCAG Linter: Clear Saved License Key"
+      }
+    ]
+  }
+}
