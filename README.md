@@ -2,6 +2,9 @@
 
 Fix European Accessibility Act (EAA) and ADA Title II defects directly in source code (`HTML`, `JSX`, `TSX`, `Vue`, `Svelte`, `Astro`, `CSS`) instead of paying for broken third-party overlay widgets.
 
+- **Pro Batch Audit & SARIF License (`EA1 $39` / `BP1 $149` Offline Ed25519)**: [Buy EA1 Pro License via Creem ($39)](https://www.creem.io/product/prod_YVZgW9vWTkLqxrYAU6LDX) · [BP1 All-Access B2B Suite ($149)](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG)
+- **Free Zero-Upload Browser Tools**: [Shopify EAA WCAG 2.2 AA & EU GPSR Self-Check](https://tryouraitools.com/tools/shopify-eaa-wcag-self-check/) · [Figma PDF A11y Preflight](https://tryouraitools.com/tools/figma-pdf-a11y-preflight/) · [All Compliance Kits](https://tryouraitools.com/kit/)
+
 ## Free Features (Zero Setup)
 
 - **Missing Image Alternatives (`WCAG 1.1.1`)**: Flags `<img>` tags missing `alt` text.
