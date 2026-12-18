@@ -2,8 +2,8 @@
 
 Fix European Accessibility Act (EAA) and ADA Title II defects directly in source code (`HTML`, `JSX`, `TSX`, `Vue`, `Svelte`, `Astro`, `CSS`) instead of paying for broken third-party overlay widgets.
 
-- **Pro Batch Audit & SARIF License (`EA1 $39` / `BP1 $149` Offline Ed25519)**: [Buy EA1 Pro License via Creem ($39)](https://www.creem.io/product/prod_YVZgW9vWTkLqxrYAU6LDX) · [BP1 All-Access B2B Suite ($149)](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG)
-- **Free Zero-Upload Browser Tools**: [Shopify EAA WCAG 2.2 AA & EU GPSR Self-Check](https://tryouraitools.com/tools/shopify-eaa-wcag-self-check/) · [Figma PDF A11y Preflight](https://tryouraitools.com/tools/figma-pdf-a11y-preflight/) · [All Compliance Kits](https://tryouraitools.com/kit/)
+- **Pro Batch Audit & Done-For-You 48h Service (`EA1 $39` / `BP1 $149` / `OD1 $249`)**: [Buy EA1 Pro License via Creem ($39)](https://www.creem.io/product/prod_YVZgW9vWTkLqxrYAU6LDX) · [BP1 All-Access B2B Suite ($149)](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG) · [OD1 Fixed-Scope 48h Storefront Remediation ($249)](https://www.creem.io/product/prod_OQNEmEEhztnCEnPstrM0f)
+- **Free Zero-Upload Browser Tools & Walkthrough**: [Shopify EAA WCAG 2.2 AA & EU GPSR Self-Check](https://tryouraitools.com/tools/shopify-eaa-wcag-self-check/) · [Figma PDF A11y Preflight](https://tryouraitools.com/tools/figma-pdf-a11y-preflight/) · [All Compliance Kits](https://tryouraitools.com/kit/) · [📺 30s Demo Video (`MP4`)](https://github.com/xiaomo945/eaa-wcag-source-linter/releases/download/v1.0.0/B2B_Short_02_Shopify_EAA_WCAG_1080x1920_60fps.mp4)
 
 ## Free Features (Zero Setup)
 
