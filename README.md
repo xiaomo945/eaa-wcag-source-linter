@@ -18,4 +18,9 @@ Fix European Accessibility Act (EAA) and ADA Title II defects directly in source
 - Full workspace batch audit exporting `.eaa-wcag-audit/EAA_WCAG_REMEDIATION_REPORT.md` and SARIF v2.1.0 CI artifacts.
 - Verified 100% offline locally via Ed25519 signature checks — zero source code leaves your editor.
 
+## Free Browser-Local Companion Utility (Zero Upload)
+
+- **WCAG Overlay Risk & Zero-CLS GPC Speed Checker**: https://tryouraitools.com/tools/wcag-overlay-risk-gpc-speed-checker/ (quick browser-side accessibility overlay & 2027 Sec-GPC audit)
+- **Public 2027 Zero-Upload Toolkit Gist**: https://gist.github.com/xiaomo945/5741533cfd8a7bc8ec312853a1c6e551
+
 Disclaimer: Static engineering self-audit helper only; does not substitute formal legal counsel or accredited manual accessibility certification.
