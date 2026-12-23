@@ -2,7 +2,7 @@
   "name": "eaa-wcag-source-linter",
   "displayName": "EAA WCAG 2.2 Anti-Overlay Source Linter (Offline Ed25519)",
   "description": "Real-time IDE accessibility linter for HTML, JSX, TSX, Vue, Svelte & CSS: catches WCAG 2.2 / EU EAA violations (missing alt, non-semantic click handlers, contrast < 4.5:1, outline:none, overlay scripts) without cloud overlays.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "publisher": "flyinghippo",
   "license": "MIT",
   "repository": {
