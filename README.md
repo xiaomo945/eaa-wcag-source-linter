@@ -27,3 +27,6 @@ Fix European Accessibility Act (EAA) and ADA Title II defects directly in source
 - **All 10 Free 2027 Compliance & Accessibility Checklists (Master Index Gist)**: https://gist.github.com/xiaomo945/1f9313d6413dcced0ee33b0f5e3bfce5
 
 Disclaimer: Static engineering self-audit helper only; does not substitute formal legal counsel or accredited manual accessibility certification.
+
+## 2027 EU EAA (EN 301 549) & US DOJ Title II Quick Reference
+- Free Public Checklist: [EU EAA & US DOJ Title II Web Accessibility Checklist Gist](https://gist.github.com/xiaomo945/84a8c0285ee3bf96910da820b89d83ea) | [All 24 Q1 Compliance Checklists](https://gist.github.com/xiaomo945/1f9313d6413dcced0ee33b0f5e3bfce5)
