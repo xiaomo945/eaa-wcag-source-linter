@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xiaomo945.github.io/eaa-wcag-source-linter/sitemap.xml
