@@ -31,3 +31,4 @@ Disclaimer: Static engineering self-audit helper only; does not substitute forma
 ## 2027 EU EAA (EN 301 549) & US DOJ Title II Quick Reference
 - Free Public Checklist: [EU EAA & US DOJ Title II Web Accessibility Checklist Gist](https://gist.github.com/xiaomo945/84a8c0285ee3bf96910da820b89d83ea) | [All 24 Q1 Compliance Checklists](https://gist.github.com/xiaomo945/1f9313d6413dcced0ee33b0f5e3bfce5)
 - **Study #24 (2027 EU EAA / WCAG 2.2 DOM Accessibility Empirical Audit)**: [View Open Findings Gist](https://gist.github.com/xiaomo945/087f3f4f5aad8abdb7f1fce30136f74f) · [Zero-Upload Shopify EAA / WCAG Self-Check](https://tryouraitools.com/tools/shopify-eaa-wcag-self-check/)
+- **Live Study #24 Canonical Report (2027 EU EAA / WCAG 2.2 E-Commerce DOM Audit)**: [Read Full Canonical Report](https://tryouraitools.com/research/eu-eaa-wcag-22-ecommerce-html-audit-2027/)
