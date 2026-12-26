@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EU EAA WCAG 2.2 AA Contrast Ratio Calculator &amp; Accessibility Preflight Reference</title>
+<meta name="description" content="Interactive local WCAG 2.2 AA/AAA hex color contrast calculator and EU European Accessibility Act (EAA) storefront audit checklist.">
+<style>body{font-family:system-ui,-apple-system,sans-serif;max-width:860px;margin:2rem auto;padding:0 1.25rem;line-height:1.65;color:#111}input{padding:.45rem;width:110px;border:1px solid #ccc;border-radius:6px}button{background:#0b57d0;color:#fff;border:0;padding:.55rem 1rem;border-radius:6px;cursor:pointer}.box{background:#f5f7fb;padding:1rem;border-radius:8px;margin:1rem 0}a{color:#0b57d0}</style>
+</head>
+<body>
+<h1>EU EAA WCAG 2.2 AA Contrast Calculator &amp; Storefront Accessibility Reference</h1>
+<p>Interactive documentation companion for <code>xiaomo945/eaa-wcag-source-linter</code> (MIT zero-telemetry VS Code / Open VSX extension). Check exact WCAG 2.2 relative luminance contrast ratios locally in your browser.</p>
+<div class="box">
+  <label>Foreground Hex: <input id="fg" value="#1E293B"></label>
+  <label>Background Hex: <input id="bg" value="#FFFFFF"></label>
+  <button id="cbtn">Compute WCAG Ratio</button>
+  <p id="cres">Ratio: 14.68:1 | Normal Text AA (4.5:1): PASS | Large Text AA (3.0:1): PASS | AAA (7.0:1): PASS</p>
+</div>
+<h2>EU EAA WCAG 2.2 &amp; Privacy Compliance Tools</h2>
+<ul>
+  <li>Audit live storefront HTML and accessibility overlays locally with <a href="https://tryouraitools.com/tools/shopify-eaa-wcag-self-check/">TryOurAITools Shopify EAA WCAG 2.2 Self-Check</a>.</li>
+  <li>Run Figma &amp; PDF accessibility preflight checks at <a href="https://tryouraitools.com/tools/figma-pdf-a11y-preflight/">TryOurAITools Figma &amp; PDF Accessibility Preflight</a>.</li>
+  <li>Review our 100-brand empirical study: <a href="https://tryouraitools.com/research/us-state-privacy-gpc-benchmark-2027/">2027 US State Privacy &amp; Sec-GPC Benchmark</a>, or stamp legal discovery packets locally with <a href="https://tryouraitools.com/tools/bates-exhibit-binder/">TryOurAITools Bates Exhibit Binder</a>.</li>
+</ul>
+<script>
+function lum(hex){
+  hex=hex.replace('#','');
+  if(hex.length!==6)return null;
+  var c=[0,2,4].map(function(i){var v=parseInt(hex.slice(i,i+2),16)/255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4);});
+  return 0.2126*c[0]+0.7152*c[1]+0.0722*c[2];
+}
+document.getElementById('cbtn').onclick=function(){
+  var l1=lum(document.getElementById('fg').value.trim()),l2=lum(document.getElementById('bg').value.trim());
+  var out=document.getElementById('cres');
+  if(l1===null||l2===null){out.textContent='Enter valid 6-digit hex colors (e.g. #1E293B).';return;}
+  var ratio=((Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05)).toFixed(2);
+  out.textContent='Ratio: '+ratio+':1 | Normal AA (4.5:1): '+(ratio>=4.5?'PASS':'FAIL')+' | Large AA (3.0:1): '+(ratio>=3?'PASS':'FAIL')+' | AAA (7.0:1): '+(ratio>=7?'PASS':'FAIL');
+};
+</script>
+</body>
+</html>
