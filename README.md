@@ -35,3 +35,7 @@ Disclaimer: Static engineering self-audit helper only; does not substitute forma
 - **Offline Compliance Kit (Gumroad Mirror)**: [DP-14 ADA WCAG 2.2 AA & US GPC Remediation Vault ($39)](https://9062378722276.gumroad.com/l/2027-ada-wcag22-aa-us-gpc-remediation-vault?utm_source=github_readme)
 - **Live Study #26 Canonical Report (2027 E-Commerce Core Web Vitals LCP/AVIF/CLS Audit)**: [Read Full Canonical Report](https://tryouraitools.com/research/ecommerce-lcp-render-blocking-avif-cls-audit-2027/) · [Open Findings Gist](https://gist.github.com/xiaomo945/2826a77a73ddff62fe4dedb8561f1742)
 - **Live Study #30 Canonical Report (2027 E-Commerce BNPL, Apple Pay, Klaviyo & ADA Overlay Stack Audit)**: [Read Full Canonical Report](https://tryouraitools.com/research/ecommerce-bnpl-accessibility-overlay-stack-audit-2027/) · [Open Findings Gist](https://gist.github.com/xiaomo945/0483459cf1eb5add30059355c8c5b207)
+
+### Empirical Research: 2027 Ecommerce Platform, Headless Next.js & CMP Audit (#36)
+- **Full Empirical Report**: [2027 Ecommerce Platform (Shopify/SFCC/Magento) & CMP Audit](https://tryouraitools.com/research/ecommerce-platform-shopify-sfcc-magento-cmp-audit-2027/) (Shopify leads at 48.7% / 73 stores, Next.js headless accounts for 29.3% / 44 stores, OneTrust holds 75.4% CMP share at 46/61, and Cloudflare proxies 56.7%)
+- **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/e46f5c7ef8bd000c3153b9037233e300)
