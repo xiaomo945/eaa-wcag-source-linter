@@ -16,7 +16,7 @@ Fix European Accessibility Act (EAA) and ADA Title II defects directly in source
 ## Pro Features (Offline Ed25519 License: `EA1` $39 or `BP1` $149)
 
 - Full workspace batch audit exporting `.eaa-wcag-audit/EAA_WCAG_REMEDIATION_REPORT.md` and SARIF v2.1.0 CI artifacts.
-- Verified 100% offline locally via Ed25519 signature checks — zero source code leaves your editor.
+- Verified 100% offline locally via Ed25519 signature checks: zero source code leaves your editor.
 
 ## Free Browser-Local Companion Utility (Zero Upload)
 
